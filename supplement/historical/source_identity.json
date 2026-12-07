@@ -1,0 +1,31 @@
+{
+  "official_release_listing": "https://www.eqtlgen.org/cis-eqtls.html",
+  "gzip_original_name": "cis-eQTL_significant_20181017.txt",
+  "comparison": "size and three byte ranges; local SHA256 in run.json",
+  "slices": [
+    {
+      "url": "https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/cis-eQTL_significant_20181017.txt.gz",
+      "slice_start": 0,
+      "content_range": "bytes 0-127/260197572",
+      "etag": "\"5f5baf34-f824cc4\"",
+      "matches_local": true,
+      "sha256": "02419e6d34236c0b2a9806d71c60db84db90b9468c70e999a8fd847f648c2e68"
+    },
+    {
+      "url": "https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/cis-eQTL_significant_20181017.txt.gz",
+      "slice_start": 130098786,
+      "content_range": "bytes 130098786-130098913/260197572",
+      "etag": "\"5f5baf34-f824cc4\"",
+      "matches_local": true,
+      "sha256": "bb7b0c7c6582944d2691737605314f898467daef29f4636c6bc1f239ad5f5735"
+    },
+    {
+      "url": "https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/cis-eQTL_significant_20181017.txt.gz",
+      "slice_start": 260197444,
+      "content_range": "bytes 260197444-260197571/260197572",
+      "etag": "\"5f5baf34-f824cc4\"",
+      "matches_local": true,
+      "sha256": "4053cb94ff971214f2680ab3ef9f54a4750e08456d6eefa74739e66b08438774"
+    }
+  ]
+}

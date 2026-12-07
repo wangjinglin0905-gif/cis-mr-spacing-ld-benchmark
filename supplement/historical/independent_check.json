@@ -1,0 +1,37 @@
+{
+  "exact_decimal_gene_counts_and_min_distance_match": 15804,
+  "smallest_reported_P": "3.27170000000001E-310",
+  "counts": {
+    "verified_failing_genes": 952
+  },
+  "example_pairs": [
+    {
+      "gene": "ENSG00000002919",
+      "symbol": "SNX11",
+      "rsid1": "rs8075058",
+      "bp1": 45482857,
+      "rsid2": "rs11651643",
+      "bp2": 45483229,
+      "gap": 372
+    },
+    {
+      "gene": "ENSG00000002933",
+      "symbol": "TMEM176A",
+      "rsid1": "rs79134156",
+      "bp1": 151353603,
+      "rsid2": "rs117152671",
+      "bp2": 151475462,
+      "gap": 121859
+    },
+    {
+      "gene": "ENSG00000003137",
+      "symbol": "CYP26B1",
+      "rsid1": "rs148005470",
+      "bp1": 72996896,
+      "rsid2": "rs114955050",
+      "bp2": 73004689,
+      "gap": 7793
+    }
+  ],
+  "primary_source_sha256": "df7b6a964b460ce9a2fc15c0b224991d344231cbdf61dcfa4b5fd5c58a7fb97e"
+}

@@ -1,0 +1,18 @@
+{
+  "start_utc": "2026-12-06T12:58:06.882382+00:00",
+  "end_utc": "2026-12-06T12:58:44.211361+00:00",
+  "python": "3.12.14",
+  "source": "C:\\mr_work\\eqtl_sig.gz",
+  "source_bytes": 260197572,
+  "source_sha256": "df7b6a964b460ce9a2fc15c0b224991d344231cbdf61dcfa4b5fd5c58a7fb97e",
+  "plan_sha256": "5a586fa9549b1ca18683ea36925496a233b8b93b695b1c9f5af725c0c72cffbd",
+  "script_sha256": "2cf3f081dbd0942cdcf4918e29ff96706059a6a6a3a0486217195383ab6abf68",
+  "counts": {
+    "source_rows": 10527168,
+    "invalid_passing_rows": 2276,
+    "source_gene_ids": 16989
+  },
+  "positive_in_both": 757,
+  "positive_P_only": 195,
+  "positive_Z_only": 74
+}

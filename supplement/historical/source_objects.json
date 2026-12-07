@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "g6_migraine.gz",
+    "endpoint": "G6_MIGRAINE",
+    "metadata_url": "https://storage.googleapis.com/storage/v1/b/finngen-public-data-r12/o/summary_stats%2Frelease%2Ffinngen_R12_G6_MIGRAINE.gz",
+    "generation": "1729595044403040",
+    "local_md5_base64": "CPeWhabAJXvJ6hjft3gXow==",
+    "remote_md5_base64": "CPeWhabAJXvJ6hjft3gXow==",
+    "match": true
+  },
+  {
+    "filename": "f5_depressio.gz",
+    "endpoint": "F5_DEPRESSIO",
+    "metadata_url": "https://storage.googleapis.com/storage/v1/b/finngen-public-data-r12/o/summary_stats%2Frelease%2Ffinngen_R12_F5_DEPRESSIO.gz",
+    "generation": "1729595109469535",
+    "local_md5_base64": "XJwOWc32DedklgWha3YFyA==",
+    "remote_md5_base64": "XJwOWc32DedklgWha3YFyA==",
+    "match": true
+  },
+  {
+    "filename": "koa.gz",
+    "endpoint": "M13_ARTHROSIS_KNEE",
+    "metadata_url": "https://storage.googleapis.com/storage/v1/b/finngen-public-data-r12/o/summary_stats%2Frelease%2Ffinngen_R12_M13_ARTHROSIS_KNEE.gz",
+    "generation": "1729594278353226",
+    "local_md5_base64": "QCGt4RcN0bKl9tYawbXxfg==",
+    "remote_md5_base64": "QCGt4RcN0bKl9tYawbXxfg==",
+    "match": true
+  },
+  {
+    "filename": "ra.gz",
+    "endpoint": "M13_RHEUMA",
+    "metadata_url": "https://storage.googleapis.com/storage/v1/b/finngen-public-data-r12/o/summary_stats%2Frelease%2Ffinngen_R12_M13_RHEUMA.gz",
+    "generation": "1729593949275648",
+    "local_md5_base64": "Yv6KsFaSwAzbhfkos28sYg==",
+    "remote_md5_base64": "Yv6KsFaSwAzbhfkos28sYg==",
+    "match": true
+  }
+]

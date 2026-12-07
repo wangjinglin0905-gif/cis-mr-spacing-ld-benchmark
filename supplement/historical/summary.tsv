@@ -1,0 +1,5 @@
+﻿ranking	subset	eligible	span_gt_1Mb	last_failed	all_failed	chromosomes	bad_pairs_gene_summed
+P	all	15804	3812	952	0	22	16839644
+P	outside_MHC	15581	3633	839	0	22	5121643
+absZ	all	15804	3812	831	0	21	13923339
+absZ	outside_MHC	15581	3633	722	0	21	4437983

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this archived release when using these materials."
+type: dataset
+title: "Reproducibility materials for Physical distance and linkage disequilibrium in cis-Mendelian randomization"
+version: 1.0.0
+doi: "10.5281/zenodo.24911081"
+repository-code: "https://github.com/wangjinglin0905-gif/cis-mr-spacing-ld-benchmark"
+authors:
+  - family-names: "Wang"
+    given-names: "Jinglin"
+  - family-names: "Han"
+    given-names: "Lu"
+  - family-names: "Li"
+    given-names: "Fei"
+  - family-names: "Yang"
+    given-names: "Zaili"
+  - family-names: "Ma"
+    given-names: "Zhifeng"
+  - family-names: "Yang"
+    given-names: "Qian"

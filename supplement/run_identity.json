@@ -1,0 +1,18 @@
+{
+  "lock": {
+    "utc": "2026-12-06T14:12:43.850706+00:00",
+    "plan": "8bf2fd40cd9678a5bba10086b24facb21649684fea4446678de92c5bad4714d4",
+    "probes": "fe102749b3b602ab29a352878ef019c8c2bddfc0f85c225fcd492d16c2fb9509"
+  },
+  "numpy": "2.5.5",
+  "ref_files": {
+    ".bed": "96da36833e797ceebcd5faf97bff4aa66cfdc0e3860a85a0d244e249f53a2463",
+    ".bim": "0375fd0274b00160f6b17a7d6b4759c1c236842b03067db9051364501478653e",
+    ".fam": "ccc5f19953f0f7debd096aaaf26aef11e49c8fad803abdfcd44f955ac9c5edc8"
+  },
+  "plink": "9aa2fcc6bc452370552991e429f5fafe553348a8fcca8c8efb7eaf8ea335ad90",
+  "smr": "31e1fb1765471eacda180a49f827e8d856d92fd6f272865225e0e466c1953c69",
+  "extracted_unique_source_ids": 87209,
+  "ld_subset_variants": 11786,
+  "estimated_probes": 337
+}

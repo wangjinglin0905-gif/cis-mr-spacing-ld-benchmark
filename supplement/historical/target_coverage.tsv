@@ -1,0 +1,21 @@
+﻿gene	blood_release_rows	blood_P_lt_5e8	brain_probes	brain_archived_P_lt_5e8	brain_interpretation
+DRD1	0	0	ENSG00000184845.4	20	present in extract
+DRD2	0	0	ENSG00000149295.14	212	present in extract
+DRD3	0	0		0	no indexed probe in distributed autosomes
+DRD5	0	0	ENSG00000169676.6	770	present in extract
+HTR1A	0	0	ENSG00000178394.5	68	present in extract
+HTR2A	0	0	ENSG00000102468.11	15	present in extract
+HTR2B	0	0		0	no indexed probe in distributed autosomes
+HTR2C	0	0		0	no indexed probe in distributed autosomes
+HTR7	0	0		0	no indexed probe in distributed autosomes
+ACHE	0	0	ENSG00000087085.16	1	present in extract
+BCHE	0	0	ENSG00000114200.10	485	present in extract
+MAOA	0	0		0	no indexed probe in distributed autosomes
+NFKB1	664	399	ENSG00000109320.13	168	present in extract
+CASP1	1390	1111	ENSG00000137752.24	27	present in extract
+ALOX15	546	451	ENSG00000161905.13	273	present in extract
+HIF1A	443	360	ENSG00000100644.17	2	present in extract
+CYP2D6	1445	1142	ENSG00000100197.23	664	present in extract
+PTGS2	786	592		0	no indexed probe in distributed autosomes
+OPRM1	0	0	ENSG00000112038.18	68	present in extract
+ESR1	305	208	ENSG00000091831.24	141	present in extract

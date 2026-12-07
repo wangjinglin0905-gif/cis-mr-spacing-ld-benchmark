@@ -1,0 +1,8 @@
+{
+  "scope": "Post hoc; restricted to discordant genes",
+  "genes_evaluated": 269,
+  "P_then_absZ_matches_Z_classification": 269,
+  "P_then_absZ_order_equals_Z_order": 20,
+  "P_then_absZ_order_changes": 269,
+  "genes_with_tied_reported_P": 269
+}
